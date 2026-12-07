@@ -56,7 +56,11 @@
     "uuid": "^11.1.1",
     "webpack-dev-server": "^5.2.5",
     "websocket-driver": "^0.8.3",
-    "open": "^11.0.0"
+    "open": "^11.0.0",
+    "minimatch": "^11.0.1",
+    "eslint-plugin-import": {
+      "minimatch": "^3.1.2"
+    }
   },
   "dependencies": {
     "@patternfly/patternfly": "6.6.1",
