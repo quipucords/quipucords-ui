@@ -48,8 +48,10 @@
     "test:types": "tsc --noEmit"
   },
   "overrides": {
+    "glob": "^14.0.6",
     "js-yaml": "^5.0.0",
     "less": "^4.8.1",
+    "minimatch": "^11.0.8",
     "postcss": "^8.5.25",
     "serialize-javascript": "^7.0.3",
     "uuid": "^11.1.1",
@@ -103,10 +105,9 @@
     "eslint-plugin-react": "^7.35.2",
     "eslint-plugin-react-hooks": "^7.0.1",
     "express": "^5.2.0",
-    "glob": "^14.0.0",
     "globals": "^17.3.0",
-    "jest": "30.5.0",
-    "jest-environment-jsdom": "30.5.0",
+    "jest": "^30.5.0",
+    "jest-environment-jsdom": "^30.5.0",
     "jest-watch-typeahead": "3.0.1",
     "prettier": "3.9.6",
     "ts-jest": "^29.2.5",
