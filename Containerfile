@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:91a981b3e06080cd8affe1d1d976e2748b61a221c47849955fbb5723824d7c3c as npm_builder
+FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:f2159b2f3ffb466334fdba22767046cb407fb92efd8f7b6beb31d2076302ad70 as npm_builder
 ARG QUIPUCORDS_BRANDED="false"
 ARG REACT_APP_FEATURE_REPORTS_VIEW="true"
 ARG REACT_APP_FEATURE_VAULT_AUTH="true"
